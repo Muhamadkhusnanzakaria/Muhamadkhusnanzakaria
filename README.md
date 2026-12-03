@@ -12,10 +12,6 @@ I build practical software solutions across web development, data-driven applica
 
 ---
 
-## Selected Projects
-
-> The projects below are based on repositories in my GitHub account. Their source repositories are currently private, so the code is not publicly accessible. Public case studies or sanitized demos can be added after security, privacy, and client-permission reviews.
-
 ### 1. ACM ContentFlow
 An internal content planning and workflow application for managing client work and social-media production.
 
