@@ -2,7 +2,7 @@
 
 **Informatics Graduate | Python & AI/ML Developer | Web Application Developer**
 
-I build practical software solutions across web development, data-driven applications, and AI-assisted products. My GitHub projects include internal business tools, client and lead management systems, cooperative product platforms, and machine-learning prototypes.
+I build practical software solutions across web development, data-driven applications, and AI-assisted products. My work includes internal business tools, client and lead management systems, cooperative product platforms, and machine-learning prototypes.
 
 - 🎓 Bachelor's degree in Informatics
 - 🐍 Python, data processing, and machine-learning projects
@@ -12,23 +12,25 @@ I build practical software solutions across web development, data-driven applica
 
 ---
 
-## Featured Projects
+## Selected Projects
 
-### 1. [ACM ContentFlow](https://github.com/Muhamadkhusnanzakaria/acm-contentflow)
+> The projects below are based on repositories in my GitHub account. Their source repositories are currently private, so the code is not publicly accessible. Public case studies or sanitized demos can be added after security, privacy, and client-permission reviews.
+
+### 1. ACM ContentFlow
 An internal content planning and workflow application for managing client work and social-media production.
 
 - Dashboard and workspace-oriented workflow
 - Content, calendar, board, client, approval, and analytics areas
 - **Stack:** Next.js, React, TypeScript, Supabase, Tailwind CSS
 
-### 2. [WEBACM](https://github.com/Muhamadkhusnanzakaria/WEBACM)
+### 2. WEBACM
 A website project for PT Algoritma Cipta Media, built around company services, selected work, and a content-managed web presence.
 
 - Component-based page sections and animated interface
 - Content integration using Sanity
 - **Stack:** Next.js, React, TypeScript, GSAP, Sanity
 
-### 3. [Koperasi Nira Kamukten Web](https://github.com/Muhamadkhusnanzakaria/Koperasi_nira_Kamukten_Web)
+### 3. Koperasi Nira Kamukten Web
 A web platform for a coconut sugar farmers' cooperative, with product information and cooperative updates.
 
 - Product and announcement content on the homepage
@@ -36,34 +38,34 @@ A web platform for a coconut sugar farmers' cooperative, with product informatio
 - Supabase-backed content integration
 - **Stack:** Next.js, React, TypeScript, Supabase, Framer Motion
 
-### 4. [Mental-Healt](https://github.com/Muhamadkhusnanzakaria/Mental-Healt)
+### 4. Mental-Healt
 A Streamlit mental-support chatbot prototype combining text-based emotion classification and generative AI responses.
 
 - TF-IDF text features and Multinomial Naive Bayes classification
-- Emotion categories such as sadness, happiness, calmness, anger, fear, and anxiety
+- Emotion categories including sadness, happiness, calmness, anger, fear, and anxiety
 - Gemini integration for conversational responses
 - Camera-based facial-expression exploration
 - **Stack:** Python, Streamlit, scikit-learn, Pandas, MediaPipe, Gemini API
 
-### 5. [CariClient](https://github.com/Muhamadkhusnanzakaria/CariClient)
+### 5. CariClient
 A PHP-based prospect and client-management tool.
 
 - Business prospect dashboard and status tracking
 - Lead details, follow-up history, and outreach workflows
 - CSV import support
-- **Stack:** PHP, MySQL/PDO, Bootstrap
+- **Stack:** PHP, PDO, MySQL, Bootstrap
 
-### 6. [SistemmanajemenACM](https://github.com/Muhamadkhusnanzakaria/SistemmanajemenACM)
+### 6. SistemmanajemenACM
 An administration and business-management system for PT Algoritma Cipta Media.
 
 - Modules for employees, clients, documents, approvals, expenses, invoices, and reports
 - Role and permission-oriented application structure
 - **Stack:** Laravel, PHP, SQLite/MySQL
 
-### Other Projects
+### Additional Projects
 
-- **[Dietify_APP](https://github.com/Muhamadkhusnanzakaria/Dietify_APP)** — an Express-based diet application prototype using EJS, sessions, and MySQL-related dependencies.
-- **[HmI_Purwokerto](https://github.com/Muhamadkhusnanzakaria/HmI_Purwokerto)** — a Laravel web application repository for HMI Purwokerto.
+- **Dietify_APP** — an Express-based diet application prototype using EJS, sessions, and MySQL-related dependencies.
+- **HmI_Purwokerto** — a Laravel web application repository for HMI Purwokerto.
 
 ---
 
