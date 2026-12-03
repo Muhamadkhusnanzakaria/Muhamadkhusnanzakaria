@@ -1,130 +1,109 @@
-# Hi there, I'm Khusnan Zakaria! 👋
+# Hi, I'm Muhamad Khusnan Zakaria 👋
 
-### AI & Machine Learning Developer | Python Developer | Web Developer
+**Informatics Graduate | Python & AI/ML Developer | Web Application Developer**
 
-I'm an Informatics graduate passionate about building intelligent applications, developing data-driven solutions, and creating modern web experiences.
+I build practical software solutions across web development, data-driven applications, and AI-assisted products. My GitHub projects include internal business tools, client and lead management systems, cooperative product platforms, and machine-learning prototypes.
 
-I enjoy exploring the intersection of Artificial Intelligence, Machine Learning, and Software Engineering to solve real-world problems.
-
-- 🎓 Bachelor's Degree in Informatics
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 🐍 Building applications with Python
-- 🌐 Developing modern web applications
-- 📊 Exploring data science and predictive modeling
-- 🚀 Always learning, building, and improving
+- 🎓 Bachelor's degree in Informatics
+- 🐍 Python, data processing, and machine-learning projects
+- 🌐 Web applications with Next.js, React, TypeScript, PHP, and Laravel
+- 🗄️ Database-backed applications with Supabase and MySQL
+- 🤝 Open to IT opportunities, collaborations, and freelance projects
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Featured Projects
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+### 1. [ACM ContentFlow](https://github.com/Muhamadkhusnanzakaria/acm-contentflow)
+An internal content planning and workflow application for managing client work and social-media production.
 
-### AI, Machine Learning & Data Science
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+- Dashboard and workspace-oriented workflow
+- Content, calendar, board, client, approval, and analytics areas
+- **Stack:** Next.js, React, TypeScript, Supabase, Tailwind CSS
 
-### Web Development
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+### 2. [WEBACM](https://github.com/Muhamadkhusnanzakaria/WEBACM)
+A website project for PT Algoritma Cipta Media, built around company services, selected work, and a content-managed web presence.
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+- Component-based page sections and animated interface
+- Content integration using Sanity
+- **Stack:** Next.js, React, TypeScript, GSAP, Sanity
 
----
+### 3. [Koperasi Nira Kamukten Web](https://github.com/Muhamadkhusnanzakaria/Koperasi_nira_Kamukten_Web)
+A web platform for a coconut sugar farmers' cooperative, with product information and cooperative updates.
 
-## 🚀 Featured Projects
+- Product and announcement content on the homepage
+- Bilingual interface elements
+- Supabase-backed content integration
+- **Stack:** Next.js, React, TypeScript, Supabase, Framer Motion
 
-### 1. Hoax News Detection Using Machine Learning
-A comparative research project evaluating machine learning algorithms for detecting Indonesian hoax news.
+### 4. [Mental-Healt](https://github.com/Muhamadkhusnanzakaria/Mental-Healt)
+A Streamlit mental-support chatbot prototype combining text-based emotion classification and generative AI responses.
 
-- Algorithms: Naive Bayes, Logistic Regression, and Support Vector Machine.
-- Feature representations: TF-IDF and BERT embeddings.
-- Evaluation: Accuracy, Precision, Recall, F1-Score, and Confusion Matrix.
-- Tools: Python, Scikit-learn, Pandas, and Google Colab.
+- TF-IDF text features and Multinomial Naive Bayes classification
+- Emotion categories such as sadness, happiness, calmness, anger, fear, and anxiety
+- Gemini integration for conversational responses
+- Camera-based facial-expression exploration
+- **Stack:** Python, Streamlit, scikit-learn, Pandas, MediaPipe, Gemini API
 
-### 2. ACM ContentFlow
-An internal content management and social media planning application designed to streamline digital marketing workflows.
+### 5. [CariClient](https://github.com/Muhamadkhusnanzakaria/CariClient)
+A PHP-based prospect and client-management tool.
 
-- Client management and content planning.
-- Content production and publishing status tracking.
-- Dashboard and workflow management.
-- Technologies: Next.js, TypeScript, Supabase, and Tailwind CSS.
+- Business prospect dashboard and status tracking
+- Lead details, follow-up history, and outreach workflows
+- CSV import support
+- **Stack:** PHP, MySQL/PDO, Bootstrap
 
-### 3. WISME – Tourism Information Management System
-A web-based information management solution designed to support tourism village management and digital transformation.
+### 6. [SistemmanajemenACM](https://github.com/Muhamadkhusnanzakaria/SistemmanajemenACM)
+An administration and business-management system for PT Algoritma Cipta Media.
 
-- Tourism information management.
-- Digital promotion and tourism content.
-- Supporting local tourism management.
-- Developed as part of a community-oriented digital transformation initiative.
+- Modules for employees, clients, documents, approvals, expenses, invoices, and reports
+- Role and permission-oriented application structure
+- **Stack:** Laravel, PHP, SQLite/MySQL
 
-### 4. Koperasi Nira Kamukten Website
-A modern web platform designed to introduce and promote local coconut sugar products.
+### Other Projects
 
-- Responsive product showcase.
-- Product and blog management concept.
-- Administrative dashboard.
-- Technologies: Next.js, TypeScript, and Tailwind CSS.
-
-### 5. Mental Support Chatbot
-An AI-based chatbot prototype designed to provide conversational mental wellness support.
-
-- Text processing using TF-IDF.
-- Naive Bayes classification.
-- Interactive interface using Streamlit.
-- Python-based machine learning implementation.
-
-### 6. Dietify
-An AI-related project focused on supporting digital diet and nutrition experiences.
+- **[Dietify_APP](https://github.com/Muhamadkhusnanzakaria/Dietify_APP)** — an Express-based diet application prototype using EJS, sessions, and MySQL-related dependencies.
+- **[HmI_Purwokerto](https://github.com/Muhamadkhusnanzakaria/HmI_Purwokerto)** — a Laravel web application repository for HMI Purwokerto.
 
 ---
 
-## 📚 Areas of Interest
+## Tech Stack
 
-- Artificial Intelligence
-- Machine Learning & Deep Learning
-- Natural Language Processing (NLP)
-- Computer Vision
-- Data Science & Analytics
-- Full-Stack Web Development
-- Digital Product Development
+**Languages & Web:** Python · JavaScript · TypeScript · PHP · React · Next.js · Laravel · Express.js
+
+**AI & Data:** scikit-learn · Pandas · NumPy · TensorFlow · OpenCV · Streamlit · MediaPipe
+
+**Backend & Tools:** Supabase · MySQL · Git · GitHub · Google Colab · Sanity
 
 ---
 
-## 📈 GitHub Statistics
+## Areas of Interest
+
+- Artificial Intelligence and Machine Learning
+- Natural Language Processing
+- Data Science and analytics
+- Full-stack web application development
+- Business process and workflow automation
+
+---
+
+## GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muhamadkhusnanzakaria&show_icons=true&theme=github_dark&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhamadkhusnanzakaria&layout=compact&theme=github_dark&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Muhamadkhusnanzakaria&theme=github-dark-blue&hide_border=true)
+---
+
+## Let's Connect
+
+I'm interested in IT opportunities, collaborative projects, and freelance work.
+
+- **GitHub:** [Muhamadkhusnanzakaria](https://github.com/Muhamadkhusnanzakaria)
+- **LinkedIn:** Add your LinkedIn profile URL
+- **Portfolio:** Add your portfolio URL when available
+- **Email:** Add a professional contact email
 
 ---
 
-## 🤝 Let's Connect!
-
-I'm open to opportunities, collaborations, freelance projects, and meaningful discussions about technology.
-
-- 💼 LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
-- 🌐 Portfolio: Coming Soon
-- 📧 Email: Contact me through GitHub
-
----
-
-⭐ *"Turning ideas into intelligent solutions through technology."*
-
-Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+*Building useful digital products through code, data, and continuous learning.*
